@@ -1,0 +1,33 @@
+ALGORITHM algo_checkpoint
+VAR
+    character_counter , sentences_counter , vowels_counter: INTEGER
+    sentence : STRING
+
+BEGIN
+    write ("enter sentences");
+    read : (sentence)
+    i=0
+    WHILE (sentence[i] /= ".") DO
+        ++ character_counter
+
+    
+    IF (sentence[i] = " ") THEN
+        ++ sentences_counter
+    ELSE_IF (
+   sentence[i] = "A" OR sentence[i] = "E" OR sentence[i] = "I" OR
+   sentence[i] = "O" OR sentence[i] = "U" OR
+   sentence[i] = "a" OR sentence[i] = "e" OR sentence[i] = "i" OR
+   sentence[i] = "o" OR sentence[i] = "u" 
+)
+;
+        THEN
+        ++ vowels_counter
+    END_IF
+        END_WHILE
+    
+    
+
+
+
+
+END
